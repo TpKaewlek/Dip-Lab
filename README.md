@@ -23,9 +23,9 @@ An interactive web-based learning and experimentation platform for **Digital Ima
 
 ---
 
-## 👨‍🏫 Co-founder & Academic Leadership
+## 👨‍🏫 Founder & Academic Leadership
 
-- **Asst. Prof. Dr. Titipong Kaewlek, Ph.D.** *(Co-founder of DIP-Lab)*
+- **Asst. Prof. Dr. Titipong Kaewlek, Ph.D.** *(Founder of DIP-Lab)*
 - Head of **Interdisciplinary Health and Data Sciences Research Unit (IHaDS)** — [ihads.vercel.app](https://ihads.vercel.app/#about)
 - Lecturer, Department of Radiological Technology & Program of Medical Physics, Faculty of Allied Health Sciences, **Naresuan University, THAILAND**
 
